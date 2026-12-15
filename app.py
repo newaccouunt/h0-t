@@ -47,7 +47,7 @@ def get_uptime():
     minutes, seconds = divmod(remainder, 60)
     return f"{days}d {hours}h {minutes}m {seconds}s"
 
-TOKEN = '8984731289:AAE5sjXC_wBvNUH46du-2qL_CSnmtENPpSI'
+TOKEN = '8899527443:AAFcQHgMAt4Xm7yTzdtrtpPhxuPFHK92T1w'
 OWNER_ID = 6840524720
 ADMIN_ID = 6840524720
 YOUR_USERNAME = '@BRONX_ULTRA'
@@ -62,8 +62,8 @@ UPLOAD_BOTS_DIR = os.path.join(BASE_DIR, 'upload_bots')
 IROTECH_DIR = os.path.join(BASE_DIR, 'inf')
 DATABASE_PATH = os.path.join(IROTECH_DIR, 'bot_data.db')
 
-FREE_USER_LIMIT = 20
-SUBSCRIBED_USER_LIMIT = 15
+FREE_USER_LIMIT = 1
+SUBSCRIBED_USER_LIMIT = 50
 ADMIN_LIMIT = 999
 OWNER_LIMIT = float('inf')
 
